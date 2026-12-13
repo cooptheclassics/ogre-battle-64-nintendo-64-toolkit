@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "ogre-battle-64-nintendo-64-toolkit",
+  "name": "Ogre Battle 64: Person of Lordly Caliber Co-op Kit",
+  "system": "Nintendo 64",
+  "edition": "USA v1.0",
+  "mode": "2-8 players command units in real-time battles",
+  "requirements": "Ogre Battle 64: Person of Lordly Caliber USA v1.0 ROM, Nintendo 64 emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/ogre-battle-64-nintendo-64-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
